@@ -56,10 +56,10 @@ export default function BlogPage() {
 	return (
 		<main className="p-8 border-t border-dashed">
 			<div>
-				<h1 className="text-3xl tracking-tight">Blog</h1>
+				<h1 className="text-3xl tracking-tight">Writings</h1>
 				<p className="text-muted-foreground mt-2 text-lg">
-					A collection of articles and thoughts on software development and who
-					I am as a person.
+					Thoughts, ideas, and essays on technology, life, and everything in
+					between.
 				</p>
 			</div>
 			<table className="mt-8 w-full">

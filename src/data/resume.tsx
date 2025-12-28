@@ -24,7 +24,7 @@ const RESUME = {
 				</svg>
 			),
 			company: "Vercel",
-			role: "Engineering Intern",
+			role: "Software Engineering Intern",
 			description: "",
 			start_date: "2025-09-01",
 			end_date: "2025-12-01",
@@ -119,7 +119,7 @@ const RESUME = {
 				"GrokHunt is an autonomous recruiting platform built at the xAI Hackathon 2025. It scans Twitter for talented developers, evaluates their work using Grok's reasoning engine, generates candidate scores and narratives, and sends personalized interview invitations. The system uses reinforcement learning to continuously improve its accuracy.",
 			imagePath: "/grokhunt.png",
 			liveUrl: "https://devpost.com/software/grokhunt",
-			stack: ["Next.js", "Python", "FastAPI", "LLMs", "X API"],
+			stack: ["Next.js", "Python", "FastAPI", "Grok API", "X API"],
 			keyFeatures: [
 				"Autonomous candidate discovery from Twitter",
 				"AI-powered evaluation using Grok's reasoning",
@@ -131,7 +131,7 @@ const RESUME = {
 				{ name: "Pragalvha Sharma" },
 				{ name: "Krishna Arya" },
 			],
-			awards: ["Featured by xAI"],
+			awards: ["xAI Hackathon"],
 			featuredLink: {
 				label: "Featured by xAI",
 				url: "https://x.com/xai/status/1997875261669621787",
@@ -181,7 +181,7 @@ const RESUME = {
 			challenges: "Implementing streaming responses for AI-generated content required careful management of WebSocket connections and state synchronization between frontend and backend. Additionally, optimizing API costs while maintaining response quality was a key technical challenge.",
 			collaborators: [
 			],
-			awards: [],
+			awards: ["StormHacks"],
 			inProgress: false,
 			year: 2023,
 		},

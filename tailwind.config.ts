@@ -8,8 +8,11 @@ export default {
     "./src/app/**/*.{js,ts,jsx,tsx,mdx}",
   ],
   theme: {
-  	extend: {
-  		colors: {
+   	extend: {
+   		fontFamily: {
+   			mono: ['JetBrains Mono', 'monospace'],
+   		},
+   		colors: {
   			background: 'hsl(var(--background))',
   			foreground: 'hsl(var(--foreground))',
   			card: {
